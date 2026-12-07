@@ -1,12 +1,42 @@
 {
-  "generated_at": "2026-12-07T02:49:03+08:00",
-  "source_date": "2026-12-03",
+  "generated_at": "2026-12-08T07:57:21+08:00",
+  "source_date": "2026-12-07",
   "results": [
     {
-      "code": "49166",
-      "name": "事欣科六",
-      "url_path": "news/49166.html",
-      "title": "49166 事欣科六"
+      "code": "36054",
+      "name": "宏致四",
+      "url_path": "news/36054.html",
+      "title": "36054 宏致四"
+    },
+    {
+      "code": "45403",
+      "name": "全球傳動三",
+      "url_path": "news/45403.html",
+      "title": "45403 全球傳動三"
+    },
+    {
+      "code": "82711",
+      "name": "宇瞻一",
+      "url_path": "news/82711.html",
+      "title": "82711 宇瞻一"
+    },
+    {
+      "code": "15602",
+      "name": "中砂二",
+      "url_path": "news/15602.html",
+      "title": "15602 中砂二"
+    },
+    {
+      "code": "24643",
+      "name": "盟立三",
+      "url_path": "news/24643.html",
+      "title": "24643 盟立三"
+    },
+    {
+      "code": "34913",
+      "name": "昇達科三",
+      "url_path": "news/34913.html",
+      "title": "34913 昇達科三"
     }
   ]
 }
