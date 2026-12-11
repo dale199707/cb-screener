@@ -1,30 +1,36 @@
 {
-  "generated_at": "2026-12-10T09:01:46+08:00",
-  "source_date": "2026-12-09",
+  "generated_at": "2026-12-11T11:42:11+08:00",
+  "source_date": "2026-12-10",
   "results": [
     {
-      "code": "32191",
-      "name": "倚強科一",
-      "url_path": "news/32191.html",
-      "title": "32191 倚強科一"
+      "code": "66702",
+      "name": "復盛應用二",
+      "url_path": "news/66702.html",
+      "title": "66702 復盛應用二"
     },
     {
-      "code": "30454",
-      "name": "台灣大四",
-      "url_path": "news/30454.html",
-      "title": "30454 台灣大四"
+      "code": "61506",
+      "name": "撼訊六",
+      "url_path": "news/61506.html",
+      "title": "61506 撼訊六"
     },
     {
-      "code": "30455",
-      "name": "台灣大五",
-      "url_path": "news/30455.html",
-      "title": "30455 台灣大五"
+      "code": "24643",
+      "name": "盟立三",
+      "url_path": "news/24643.html",
+      "title": "24643 盟立三"
     },
     {
-      "code": "33247",
-      "name": "雙鴻七",
-      "url_path": "news/33247.html",
-      "title": "33247 雙鴻七"
+      "code": "15697",
+      "name": "濱川七",
+      "url_path": "news/15697.html",
+      "title": "15697 濱川七"
+    },
+    {
+      "code": "80213",
+      "name": "尖點三",
+      "url_path": "news/80213.html",
+      "title": "80213 尖點三"
     }
   ]
 }
