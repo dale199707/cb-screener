@@ -1,36 +1,24 @@
 {
-  "generated_at": "2026-12-14T10:05:01+08:00",
-  "source_date": "2026-12-11",
+  "generated_at": "2026-12-15T15:51:25+08:00",
+  "source_date": "2026-12-14",
   "results": [
     {
-      "code": "49166",
-      "name": "事欣科六",
-      "url_path": "news/49166.html",
-      "title": "49166 事欣科六"
+      "code": "99332",
+      "name": "中鼎二",
+      "url_path": "news/99332.html",
+      "title": "99332 中鼎二"
     },
     {
-      "code": "36054",
-      "name": "宏致四",
-      "url_path": "news/36054.html",
-      "title": "36054 宏致四"
+      "code": "66702",
+      "name": "復盛應用二",
+      "url_path": "news/66702.html",
+      "title": "66702 復盛應用二"
     },
     {
-      "code": "30455",
-      "name": "台灣大五",
-      "url_path": "news/30455.html",
-      "title": "30455 台灣大五"
-    },
-    {
-      "code": "30811",
-      "name": "聯亞一",
-      "url_path": "news/30811.html",
-      "title": "30811 聯亞一"
-    },
-    {
-      "code": "17172",
-      "name": "長興二",
-      "url_path": "news/17172.html",
-      "title": "17172 長興二"
+      "code": "33246",
+      "name": "雙鴻六",
+      "url_path": "news/33246.html",
+      "title": "33246 雙鴻六"
     }
   ]
 }
