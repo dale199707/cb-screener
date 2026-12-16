@@ -1,24 +1,30 @@
 {
-  "generated_at": "2026-12-15T15:51:25+08:00",
-  "source_date": "2026-12-14",
+  "generated_at": "2026-12-16T12:49:30+08:00",
+  "source_date": "2026-12-16",
   "results": [
     {
-      "code": "99332",
-      "name": "中鼎二",
-      "url_path": "news/99332.html",
-      "title": "99332 中鼎二"
+      "code": "24762",
+      "name": "鉅祥二",
+      "url_path": "news/24762.html",
+      "title": "24762 鉅祥二"
     },
     {
-      "code": "66702",
-      "name": "復盛應用二",
-      "url_path": "news/66702.html",
-      "title": "66702 復盛應用二"
+      "code": "65096",
+      "name": "聚和六",
+      "url_path": "news/65096.html",
+      "title": "65096 聚和六"
     },
     {
-      "code": "33246",
-      "name": "雙鴻六",
-      "url_path": "news/33246.html",
-      "title": "33246 雙鴻六"
+      "code": "30455",
+      "name": "台灣大五",
+      "url_path": "news/30455.html",
+      "title": "30455 台灣大五"
+    },
+    {
+      "code": "80213",
+      "name": "尖點三",
+      "url_path": "news/80213.html",
+      "title": "80213 尖點三"
     }
   ]
 }
