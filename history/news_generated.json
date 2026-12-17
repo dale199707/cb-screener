@@ -1,30 +1,78 @@
 {
-  "generated_at": "2026-12-17T04:00:11+08:00",
-  "source_date": "2026-12-16",
+  "generated_at": "2026-12-18T00:47:50+08:00",
+  "source_date": "2026-12-17",
   "results": [
     {
-      "code": "24762",
-      "name": "鉅祥二",
-      "url_path": "news/24762.html",
-      "title": "24762 鉅祥二"
+      "code": "34163",
+      "name": "融程電三",
+      "url_path": "news/34163.html",
+      "title": "34163 融程電三"
     },
     {
-      "code": "65096",
-      "name": "聚和六",
-      "url_path": "news/65096.html",
-      "title": "65096 聚和六"
+      "code": "34793",
+      "name": "安勤三",
+      "url_path": "news/34793.html",
+      "title": "34793 安勤三"
     },
     {
-      "code": "30455",
-      "name": "台灣大五",
-      "url_path": "news/30455.html",
-      "title": "30455 台灣大五"
+      "code": "811210",
+      "name": "至上十",
+      "url_path": "news/811210.html",
+      "title": "811210 至上十"
     },
     {
-      "code": "80213",
-      "name": "尖點三",
-      "url_path": "news/80213.html",
-      "title": "80213 尖點三"
+      "code": "61506",
+      "name": "撼訊六",
+      "url_path": "news/61506.html",
+      "title": "61506 撼訊六"
+    },
+    {
+      "code": "49675",
+      "name": "十銓五",
+      "url_path": "news/49675.html",
+      "title": "49675 十銓五"
+    },
+    {
+      "code": "82711",
+      "name": "宇瞻一",
+      "url_path": "news/82711.html",
+      "title": "82711 宇瞻一"
+    },
+    {
+      "code": "65101",
+      "name": "精測一",
+      "url_path": "news/65101.html",
+      "title": "65101 精測一"
+    },
+    {
+      "code": "62854",
+      "name": "啟碁四",
+      "url_path": "news/62854.html",
+      "title": "62854 啟碁四"
+    },
+    {
+      "code": "32609",
+      "name": "威剛九",
+      "url_path": "news/32609.html",
+      "title": "32609 威剛九"
+    },
+    {
+      "code": "89966",
+      "name": "高力六",
+      "url_path": "news/89966.html",
+      "title": "89966 高力六"
+    },
+    {
+      "code": "30062",
+      "name": "晶豪科二",
+      "url_path": "news/30062.html",
+      "title": "30062 晶豪科二"
+    },
+    {
+      "code": "82993",
+      "name": "群聯三",
+      "url_path": "news/82993.html",
+      "title": "82993 群聯三"
     }
   ]
 }
