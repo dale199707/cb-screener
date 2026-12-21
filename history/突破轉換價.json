@@ -1,13 +1,7 @@
 {
-  "date": "2026-12-18",
-  "count": 1,
-  "codes": [
-    "34793"
-  ],
-  "first_seen": {
-    "34793": "2026-12-18"
-  },
-  "new_ticks_left": {
-    "34793": 0
-  }
+  "date": "2026-12-21",
+  "count": 0,
+  "codes": [],
+  "first_seen": {},
+  "new_ticks_left": {}
 }

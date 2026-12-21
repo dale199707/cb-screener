@@ -1,30 +1,66 @@
 {
-  "generated_at": "2026-12-20T23:45:31+08:00",
-  "source_date": "2026-12-18",
+  "generated_at": "2026-12-22T03:54:49+08:00",
+  "source_date": "2026-12-21",
   "results": [
     {
-      "code": "37171",
-      "name": "聯嘉投控一",
-      "url_path": "news/37171.html",
-      "title": "37171 聯嘉投控一"
+      "code": "31471",
+      "name": "大綜一",
+      "url_path": "news/31471.html",
+      "title": "31471 大綜一"
     },
     {
-      "code": "24762",
-      "name": "鉅祥二",
-      "url_path": "news/24762.html",
-      "title": "24762 鉅祥二"
+      "code": "49166",
+      "name": "事欣科六",
+      "url_path": "news/49166.html",
+      "title": "49166 事欣科六"
     },
     {
-      "code": "24643",
-      "name": "盟立三",
-      "url_path": "news/24643.html",
-      "title": "24643 盟立三"
+      "code": "52121",
+      "name": "凌網一",
+      "url_path": "news/52121.html",
+      "title": "52121 凌網一"
     },
     {
-      "code": "15697",
-      "name": "濱川七",
-      "url_path": "news/15697.html",
-      "title": "15697 濱川七"
+      "code": "80506",
+      "name": "廣積六",
+      "url_path": "news/80506.html",
+      "title": "80506 廣積六"
+    },
+    {
+      "code": "49067",
+      "name": "正文七",
+      "url_path": "news/49067.html",
+      "title": "49067 正文七"
+    },
+    {
+      "code": "82711",
+      "name": "宇瞻一",
+      "url_path": "news/82711.html",
+      "title": "82711 宇瞻一"
+    },
+    {
+      "code": "99392",
+      "name": "宏全二",
+      "url_path": "news/99392.html",
+      "title": "99392 宏全二"
+    },
+    {
+      "code": "15602",
+      "name": "中砂二",
+      "url_path": "news/15602.html",
+      "title": "15602 中砂二"
+    },
+    {
+      "code": "33247",
+      "name": "雙鴻七",
+      "url_path": "news/33247.html",
+      "title": "33247 雙鴻七"
+    },
+    {
+      "code": "30062",
+      "name": "晶豪科二",
+      "url_path": "news/30062.html",
+      "title": "30062 晶豪科二"
     }
   ]
 }
