@@ -1,42 +1,24 @@
 {
-  "generated_at": "2026-12-24T01:30:00+08:00",
-  "source_date": "2026-12-23",
+  "generated_at": "2027-01-01T02:00:31+08:00",
+  "source_date": "2026-12-31",
   "results": [
     {
-      "code": "24762",
-      "name": "鉅祥二",
-      "url_path": "news/24762.html",
-      "title": "24762 鉅祥二"
+      "code": "99332",
+      "name": "中鼎二",
+      "url_path": "news/99332.html",
+      "title": "99332 中鼎二"
     },
     {
-      "code": "66702",
-      "name": "復盛應用二",
-      "url_path": "news/66702.html",
-      "title": "66702 復盛應用二"
+      "code": "36913",
+      "name": "碩禾三",
+      "url_path": "news/36913.html",
+      "title": "36913 碩禾三"
     },
     {
-      "code": "32609",
-      "name": "威剛九",
-      "url_path": "news/32609.html",
-      "title": "32609 威剛九"
-    },
-    {
-      "code": "24643",
-      "name": "盟立三",
-      "url_path": "news/24643.html",
-      "title": "24643 盟立三"
-    },
-    {
-      "code": "33246",
-      "name": "雙鴻六",
-      "url_path": "news/33246.html",
-      "title": "33246 雙鴻六"
-    },
-    {
-      "code": "33247",
-      "name": "雙鴻七",
-      "url_path": "news/33247.html",
-      "title": "33247 雙鴻七"
+      "code": "36805",
+      "name": "家登五",
+      "url_path": "news/36805.html",
+      "title": "36805 家登五"
     }
   ]
 }
